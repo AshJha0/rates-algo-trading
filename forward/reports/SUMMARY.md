@@ -2,19 +2,19 @@
 
 Client RFQs, fills and hedge fills are synthetic (fitted models). Rates and the close mark are real (US Treasury par curve, NY Fed SOFR, DTCC SOFR OIS prints). See docs/research/PAPER_TRADING_PLAN.md.
 
-Decisions 13, marked sessions 12, skipped 0.
+Decisions 14, marked sessions 13, skipped 0.
 
 ## Real component: close mark on the residual position
 
 The end-of-session position times the real move from the committed close to the marking close. The desk takes no view on direction, so the expected value is zero: this line measures the exposure left overnight, not skill.
 
-Cumulative -1,275,579.35 USD over 12 sessions. Mean -106,298.28 USD a session, standard error 308,038.22 USD.
+Cumulative 5,000,239.22 USD over 13 sessions. Mean 384,633.79 USD a session, standard error 566,836.62 USD.
 
 ## Synthetic component: session P&L
 
 Synthetic. Spread income, hedge cost, carry, funding and fees from model-generated client flow against a market with no intraday moves. With the market held still the income carries almost no market risk, so its mean is many times its day-to-day variation by construction. That is a property of the set-up, not a track record, and no ratio of mean to standard deviation is printed for it or for any total that contains it.
 
-Cumulative 18,695,474.55 USD (synthetic) over 12 sessions.
+Cumulative 19,539,440.86 USD (synthetic) over 13 sessions.
 
 | Session | Marked on | Session P&L (synthetic) | Cumulative (synthetic) | Close mark (real) | Cumulative close mark (real) | End net DV01 |
 |---|---|---:|---:|---:|---:|---:|
@@ -30,3 +30,4 @@ Cumulative 18,695,474.55 USD (synthetic) over 12 sessions.
 | 2026-11-24 | 2026-11-24 | 1,872,603.56 | 14,581,632.99 | -497,006.99 | -738,956.81 | -4,574.50 |
 | 2026-11-25 | 2026-11-25 | 2,250,914.83 | 16,832,547.82 | -900,664.54 | -1,639,621.35 | 24,669.00 |
 | 2026-11-26 | 2026-11-27 | 1,862,926.73 | 18,695,474.55 | 364,042.00 | -1,275,579.35 | 43,996.00 |
+| 2026-11-30 | 2026-12-03 | 843,966.31 | 19,539,440.86 | 6,275,818.57 | 5,000,239.22 | -12,149.00 |
