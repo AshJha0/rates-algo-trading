@@ -2,19 +2,19 @@
 
 Client RFQs, fills and hedge fills are synthetic (fitted models). Rates and the close mark are real (US Treasury par curve, NY Fed SOFR, DTCC SOFR OIS prints). See docs/research/PAPER_TRADING_PLAN.md.
 
-Decisions 15, marked sessions 14, skipped 0.
+Decisions 16, marked sessions 15, skipped 0.
 
 ## Real component: close mark on the residual position
 
 The end-of-session position times the real move from the committed close to the marking close. The desk takes no view on direction, so the expected value is zero: this line measures the exposure left overnight, not skill.
 
-Cumulative 32,004,296.20 USD over 14 sessions. Mean 2,286,021.16 USD a session, standard error 1,972,479.95 USD.
+Cumulative 32,998,287.19 USD over 15 sessions. Mean 2,199,885.81 USD a session, standard error 1,838,297.99 USD.
 
 ## Synthetic component: session P&L
 
 Synthetic. Spread income, hedge cost, carry, funding and fees from model-generated client flow against a market with no intraday moves. With the market held still the income carries almost no market risk, so its mean is many times its day-to-day variation by construction. That is a property of the set-up, not a track record, and no ratio of mean to standard deviation is printed for it or for any total that contains it.
 
-Cumulative 21,580,877.18 USD (synthetic) over 14 sessions.
+Cumulative 23,122,134.63 USD (synthetic) over 15 sessions.
 
 | Session | Marked on | Session P&L (synthetic) | Cumulative (synthetic) | Close mark (real) | Cumulative close mark (real) | End net DV01 |
 |---|---|---:|---:|---:|---:|---:|
@@ -32,3 +32,4 @@ Cumulative 21,580,877.18 USD (synthetic) over 14 sessions.
 | 2026-11-26 | 2026-11-27 | 1,862,926.73 | 18,695,474.55 | 364,042.00 | -1,275,579.35 | 43,996.00 |
 | 2026-11-30 | 2026-12-03 | 843,966.31 | 19,539,440.86 | 6,275,818.57 | 5,000,239.22 | -12,149.00 |
 | 2026-12-04 | 2026-12-07 | 2,041,436.32 | 21,580,877.18 | 27,004,056.98 | 32,004,296.20 | -73,368.50 |
+| 2026-12-08 | 2026-12-08 | 1,541,257.45 | 23,122,134.63 | 993,990.99 | 32,998,287.19 | -18,950.00 |
