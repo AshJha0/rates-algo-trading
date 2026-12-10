@@ -1,0 +1,68 @@
+{
+ "as_of": "2026-12-09",
+ "notice": "SOFR (c) 2026 Federal Reserve Bank of New York. Treasury par yields: US Treasury, public domain. Swap marks derived from DTCC public price dissemination (CFTC Part 43); raw DTCC data not redistributed.",
+ "schema": "forward_inputs/1",
+ "sofr": {
+  "effective_date": "2026-12-09",
+  "pct": 3.91,
+  "revision": ""
+ },
+ "sources": [
+  {
+   "bytes": 19145,
+   "fetched_utc": "2026-12-10T15:42:31Z",
+   "name": "treasury_par_curve",
+   "sha256": "501a3df057c0a18c638a2c9cd76876cff767e29a84b24127d2e4297cebe465a6",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+  },
+  {
+   "bytes": 2398,
+   "fetched_utc": "2026-12-10T15:42:31Z",
+   "name": "nyfed_sofr",
+   "sha256": "355bd692fa30497b8d2eeb34baa1396820588f03b9d463fa3c22fe9c2e61563e",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/10.json"
+  },
+  {
+   "bytes": 1576937,
+   "fetched_utc": "2026-12-10T15:42:31Z",
+   "name": "dtcc_sdr_rates_eod",
+   "sha256": "497365a72c413d69da439973d5e322a842a9d2752d4db7d1dddde47d3606f7a8",
+   "url": "https://kgc0418-tdw-data-0.s3.amazonaws.com/cftc/eod/CFTC_CUMULATIVE_RATES_2026_12_09.zip"
+  }
+ ],
+ "swaps_pct": {
+  "10Y": {
+   "prints": 25,
+   "rate": 4.55576,
+   "source": "dtcc_median"
+  },
+  "2Y": {
+   "prints": 15,
+   "rate": 4.64776,
+   "source": "dtcc_median"
+  },
+  "30Y": {
+   "prints": 11,
+   "rate": 4.672,
+   "source": "dtcc_median"
+  },
+  "5Y": {
+   "prints": 34,
+   "rate": 4.497705,
+   "source": "dtcc_median"
+  }
+ },
+ "ust_par_pct": {
+  "10Y": 4.92,
+  "1M": 4.3,
+  "1Y": 4.7,
+  "20Y": 5.35,
+  "2Y": 4.78,
+  "30Y": 5.31,
+  "3M": 4.38,
+  "3Y": 4.74,
+  "5Y": 4.78,
+  "6M": 4.54,
+  "7Y": 4.84
+ }
+}
