@@ -2,19 +2,19 @@
 
 Client RFQs, fills and hedge fills are synthetic (fitted models). Rates and the close mark are real (US Treasury par curve, NY Fed SOFR, DTCC SOFR OIS prints). See docs/research/PAPER_TRADING_PLAN.md.
 
-Decisions 23, marked sessions 22, skipped 0.
+Decisions 24, marked sessions 23, skipped 0.
 
 ## Real component: close mark on the residual position
 
 The end-of-session position times the real move from the committed close to the marking close. The desk takes no view on direction, so the expected value is zero: this line measures the exposure left overnight, not skill.
 
-Cumulative 41,178,783.62 USD over 22 sessions. Mean 1,871,762.89 USD a session, standard error 1,264,292.24 USD.
+Cumulative 41,872,599.80 USD over 23 sessions. Mean 1,820,547.82 USD a session, standard error 1,209,158.18 USD.
 
 ## Synthetic component: session P&L
 
 Synthetic. Spread income, hedge cost, carry, funding and fees from model-generated client flow against a market with no intraday moves. With the market held still the income carries almost no market risk, so its mean is many times its day-to-day variation by construction. That is a property of the set-up, not a track record, and no ratio of mean to standard deviation is printed for it or for any total that contains it.
 
-Cumulative 34,607,535.34 USD (synthetic) over 22 sessions.
+Cumulative 35,996,197.56 USD (synthetic) over 23 sessions.
 
 | Session | Marked on | Session P&L (synthetic) | Cumulative (synthetic) | Close mark (real) | Cumulative close mark (real) | End net DV01 |
 |---|---|---:|---:|---:|---:|---:|
@@ -40,3 +40,4 @@ Cumulative 34,607,535.34 USD (synthetic) over 22 sessions.
 | 2026-12-15 | 2026-12-15 | 764,852.16 | 31,428,915.68 | -214,730.89 | 41,470,718.13 | -49,755.00 |
 | 2026-12-16 | 2026-12-16 | 1,318,776.26 | 32,747,691.94 | -226,364.54 | 41,244,353.59 | -62,715.00 |
 | 2026-12-17 | 2026-12-17 | 1,859,843.40 | 34,607,535.34 | -65,569.97 | 41,178,783.62 | -34,921.00 |
+| 2026-12-18 | 2026-12-18 | 1,388,662.22 | 35,996,197.56 | 693,816.18 | 41,872,599.80 | -14,252.50 |
