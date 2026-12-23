@@ -2,19 +2,19 @@
 
 Client RFQs, fills and hedge fills are synthetic (fitted models). Rates and the close mark are real (US Treasury par curve, NY Fed SOFR, DTCC SOFR OIS prints). See docs/research/PAPER_TRADING_PLAN.md.
 
-Decisions 25, marked sessions 24, skipped 0.
+Decisions 26, marked sessions 25, skipped 0.
 
 ## Real component: close mark on the residual position
 
 The end-of-session position times the real move from the committed close to the marking close. The desk takes no view on direction, so the expected value is zero: this line measures the exposure left overnight, not skill.
 
-Cumulative 42,049,284.70 USD over 24 sessions. Mean 1,752,053.53 USD a session, standard error 1,159,705.29 USD.
+Cumulative 42,017,400.51 USD over 25 sessions. Mean 1,680,696.02 USD a session, standard error 1,114,636.68 USD.
 
 ## Synthetic component: session P&L
 
 Synthetic. Spread income, hedge cost, carry, funding and fees from model-generated client flow against a market with no intraday moves. With the market held still the income carries almost no market risk, so its mean is many times its day-to-day variation by construction. That is a property of the set-up, not a track record, and no ratio of mean to standard deviation is printed for it or for any total that contains it.
 
-Cumulative 37,342,213.75 USD (synthetic) over 24 sessions.
+Cumulative 38,243,040.65 USD (synthetic) over 25 sessions.
 
 | Session | Marked on | Session P&L (synthetic) | Cumulative (synthetic) | Close mark (real) | Cumulative close mark (real) | End net DV01 |
 |---|---|---:|---:|---:|---:|---:|
@@ -42,3 +42,4 @@ Cumulative 37,342,213.75 USD (synthetic) over 24 sessions.
 | 2026-12-17 | 2026-12-17 | 1,859,843.40 | 34,607,535.34 | -65,569.97 | 41,178,783.62 | -34,921.00 |
 | 2026-12-18 | 2026-12-18 | 1,388,662.22 | 35,996,197.56 | 693,816.18 | 41,872,599.80 | -14,252.50 |
 | 2026-12-21 | 2026-12-21 | 1,346,016.19 | 37,342,213.75 | 176,684.90 | 42,049,284.70 | 42,889.00 |
+| 2026-12-22 | 2026-12-22 | 900,826.90 | 38,243,040.65 | -31,884.19 | 42,017,400.51 | 56,648.50 |
