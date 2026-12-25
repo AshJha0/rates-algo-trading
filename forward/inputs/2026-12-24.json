@@ -1,0 +1,72 @@
+{
+ "as_of": "2026-12-24",
+ "notice": "SOFR (c) 2026 Federal Reserve Bank of New York. Treasury par yields: US Treasury, public domain. Swap marks derived from DTCC public price dissemination (CFTC Part 43); raw DTCC data not redistributed.",
+ "schema": "forward_inputs/1",
+ "sofr": {
+  "effective_date": "2026-12-23",
+  "pct": 4.19,
+  "revision": ""
+ },
+ "sources": [
+  {
+   "bytes": 20036,
+   "fetched_utc": "2026-12-25T07:53:22Z",
+   "name": "treasury_par_curve",
+   "sha256": "55fe5052bd6851db2d4591cb35d3ee2fc1b374d04e2d6a08ad8d5aa86a6c2bc7",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+  },
+  {
+   "bytes": 2398,
+   "fetched_utc": "2026-12-25T07:53:22Z",
+   "name": "nyfed_sofr",
+   "sha256": "cd8963dc86210dcf5736bc3cf6480d4ba070e496563f540458c4a2cd4ecfeb36",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/10.json"
+  },
+  {
+   "bytes": 258116,
+   "fetched_utc": "2026-12-25T07:53:23Z",
+   "name": "dtcc_sdr_rates_eod",
+   "sha256": "3a834f2cc54cd4b531dd722e387ab189c785ca16d75981cf97befdd8b55d5670",
+   "url": "https://kgc0418-tdw-data-0.s3.amazonaws.com/cftc/eod/CFTC_CUMULATIVE_RATES_2026_12_24.zip"
+  }
+ ],
+ "swaps_pct": {
+  "10Y": {
+   "rate": 4.66493,
+   "source": "ust_plus_spread",
+   "spread_bp": -37.507,
+   "spread_from": "2026-12-23"
+  },
+  "2Y": {
+   "rate": 4.6295,
+   "source": "ust_plus_spread",
+   "spread_bp": -22.05,
+   "spread_from": "2026-12-23"
+  },
+  "30Y": {
+   "rate": 4.8045,
+   "source": "ust_plus_spread",
+   "spread_bp": -62.55,
+   "spread_from": "2026-12-23"
+  },
+  "5Y": {
+   "rate": 4.58285,
+   "source": "ust_plus_spread",
+   "spread_bp": -27.715,
+   "spread_from": "2026-12-23"
+  }
+ },
+ "ust_par_pct": {
+  "10Y": 5.04,
+  "1M": 4.35,
+  "1Y": 4.77,
+  "20Y": 5.46,
+  "2Y": 4.85,
+  "30Y": 5.43,
+  "3M": 4.46,
+  "3Y": 4.85,
+  "5Y": 4.86,
+  "6M": 4.66,
+  "7Y": 4.93
+ }
+}
