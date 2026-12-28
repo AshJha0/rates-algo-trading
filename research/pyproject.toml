@@ -34,7 +34,7 @@ notebooks = [
 # QuantLib golden generator (research/ratesresearch/goldens); the version is pinned so the
 # committed golden file regenerates exactly (DECISIONS.md DR-P1-06).
 golden = [
-    "QuantLib==1.44",
+    "QuantLib==1.44.1",
 ]
 
 [tool.setuptools.packages.find]
